@@ -1,0 +1,124 @@
+@media(max-width:1200px){
+
+.container{
+
+    width: 90% !important;
+    margin: 0 auto;
+}
+
+.home-img::before{
+
+    top: -35px;
+    font-size: 128px;
+}
+
+}
+
+@media (max-width: 1000px) {
+    .home-img img {
+      width: 100% !important;
+    }
+  }
+
+@media(max-width:910px){
+
+.nav{
+    padding: 18px 0;
+
+
+}
+
+.home-img img{
+
+    width: 100% !important;
+}
+
+.home-img::before{
+    top: -35px !important;
+    font-size: 96px;
+    
+
+
+}
+
+}
+
+@media(max-width:720px){
+    .home-img::before{
+        top: -40px !important;
+        font-size: 80px !important;
+        
+    
+    
+    }
+
+    .home-img{
+
+        height: 80% !important;
+    }
+
+    .cart-box{
+
+        grid-template-columns:1fr !important ;
+    }
+
+    .footer-c{
+
+        grid-template-columns: 1fr !important;
+
+        row-gap: 20px !important;
+
+
+
+    }
+
+}
+
+@media(max-width:550px){
+
+    #menu-icon{
+
+
+        display: block !important;
+    }
+
+    .navbar{
+
+        position: absolute;
+        top: 100%;
+          right: 0;
+          left: 0;
+          display: flex;
+          flex-direction: column;
+          background-color: $header-color;
+          row-gap: 8px;
+          padding: 10px 0;
+          text-align: center;
+          box-shadow: 0 20px 20px rgba(237, 237,237 ,0.45);
+
+          clip-path: circle(0% at 0% 0%);
+
+          transition: all .5s;
+
+    }
+
+
+    // * clip-path özelliği bir şeyi tetiklemeden önceki hali, misal tıklama,üzerinden geçme gibi, ve tetikledikten sonraki halini belirlemek için kullanılır. misal yukarıda başlangıçtaki kordinatları ve aşağıda tetiklendikten sonraki halinin kordinatları verilmiştir. circle(r at x y) değerleridir. r circle'ın yarı çapıdır. x ve y ise dairenin merkezinin konumlanacağı yeri belirler. bizim menümüz sol üst köşededir ve tetiklendiğinde sol üst köşeden açılan bir pencere isteriz. dairenin merkezi sol üst köşe olacak ondan x ve y değerlerine 0% atarız fakat daire olarak açılıp ekranı o düzgün bir şekilde kaplaması için 144% değerini gireriz. 144% girdiğimizde ekranın boyutundan büyük açılır ve biz sadece açılan bir dikdörtkenimsi yapı görürüz. Bu arada aşağıda açılan navbar için open menü classı javascriptte dinamik hale getirilsin ve başlık adından da anlaşılacağı gibi anlamlı olsun diye seçildi.
+ .navbar.open-menu{
+
+    clip-path: circle(144% at 0% 0%);
+ }
+
+ .nav-link{
+
+    display: block;
+
+    // * Display block demek block eleman olup satırı kaplaması anlamına gelir.
+    padding: 15px;
+ }
+
+ .home-img::before{
+
+    font-size: 50px !important;
+ }
+}

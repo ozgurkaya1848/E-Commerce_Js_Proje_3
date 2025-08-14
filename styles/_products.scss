@@ -1,0 +1,99 @@
+.products{
+
+    // * Title
+
+    .heading{
+
+        text-align: center;
+        font-size: 64px;
+        font-weight: 900;
+        margin-top: 20px;
+
+
+
+    }
+
+    // * Container
+
+    .product-container{
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+        gap: 16px;
+        margin-top: 32px;
+
+        // * Yukarıda büyük ve küçük ekranlardaki konumu ve sığdırmayı ayarlasın diye display:grid ve grid-template-columns:repeat'ı kullandık , parantez içerisine verdiğimiz değerler ise büyük ekranlara 4 eleman küçük ekranlara ise 1 eleman sığması gerektiğini anlatmaktaydı fakat sonra grid-template-columns:repeat(4,1fr)'ı değiştirip, otomatik olarak burada yapması, responsive kullanmamak için,grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); şeklinde küçük ekranlara 1 büyük ekranlara 4 sıpacak şekilde ayarladık.
+
+
+        .product{
+
+            // * Image
+
+            &-image{
+
+                // * .product-image'i ve benzer durumlarda benzer yapıları &-image şeklinde yazabiliriz.
+
+                width:100% ;
+                height: 350px;
+                object-fit: cover;
+            }
+
+            // * Info
+
+            &-info{
+
+                // * Yukarıda açıklama yaptığımız gibi .product-info yerine &-info'yu kullandık.
+
+                display: flex;
+                flex-direction: column;
+
+
+
+            }
+
+            &-title{
+
+                // * product-title'ı da benzer bir şekilde &-title şeklinde yazdık.
+
+                font-size: 22px;
+                font-weight: 600;
+                color: $text-color;
+                margin: 12px 0 8px ;
+
+
+
+
+            }
+
+            &-price{
+
+                font-size: 19px;
+                color: $main-color;
+                font-weight: 400;
+
+
+
+            }
+
+            .add-to-cart{
+
+                background-color: $main-color;
+                color: $bg-color;
+                font-weight: 600;
+                padding: 10px;
+                text-align: center;
+                letter-spacing: 1px;
+                margin-top: 45px;
+                cursor: pointer;
+
+
+
+
+            }
+
+
+        }
+
+
+    }
+
+}
